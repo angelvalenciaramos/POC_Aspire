@@ -1,0 +1,12 @@
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\bin\Debug\net10.0\CrewAlertSystem.ServiceDefaults.deps.json
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\bin\Debug\net10.0\CrewAlertSystem.ServiceDefaults.dll
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\bin\Debug\net10.0\CrewAlertSystem.ServiceDefaults.pdb
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\obj\Debug\net10.0\CrewAlertSystem.ServiceDefaults.csproj.AssemblyReference.cache
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\obj\Debug\net10.0\CrewAlertSystem.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\obj\Debug\net10.0\CrewAlertSystem.ServiceDefaults.AssemblyInfoInputs.cache
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\obj\Debug\net10.0\CrewAlertSystem.ServiceDefaults.AssemblyInfo.cs
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\obj\Debug\net10.0\CrewAlertSystem.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\obj\Debug\net10.0\CrewAlertSystem.ServiceDefaults.dll
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\obj\Debug\net10.0\refint\CrewAlertSystem.ServiceDefaults.dll
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\obj\Debug\net10.0\CrewAlertSystem.ServiceDefaults.pdb
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.ServiceDefaults\obj\Debug\net10.0\ref\CrewAlertSystem.ServiceDefaults.dll

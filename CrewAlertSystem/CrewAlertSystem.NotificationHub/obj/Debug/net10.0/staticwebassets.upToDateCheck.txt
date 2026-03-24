@@ -1,0 +1,2 @@
+C:\POCs\POC_Aspire\CrewAlertSystem\CrewAlertSystem.NotificationHub\wwwroot\index.html
+wwwroot\index.html

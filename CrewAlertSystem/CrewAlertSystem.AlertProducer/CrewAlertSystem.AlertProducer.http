@@ -1,0 +1,42 @@
+@CrewAlertSystem.AlertProducer_HostAddress = http://localhost:52579
+
+### Send an Info alert
+POST {{CrewAlertSystem.AlertProducer_HostAddress}}/alerts
+Content-Type: application/json
+
+{
+    "sender": "Captain",
+    "message": "All crew report to deck for safety drill",
+    "severity": "Info"
+}
+
+### Send a Warning alert
+POST {{CrewAlertSystem.AlertProducer_HostAddress}}/alerts
+Content-Type: application/json
+
+{
+    "sender": "Engineer",
+    "message": "Engine room temperature rising above normal levels",
+    "severity": "Warning"
+}
+
+### Send a Critical alert
+POST {{CrewAlertSystem.AlertProducer_HostAddress}}/alerts
+Content-Type: application/json
+
+{
+    "sender": "Navigator",
+    "message": "Severe weather ahead, all hands brace for impact",
+    "severity": "Critical"
+}
+
+
+### Send a Critical alert
+POST {{CrewAlertSystem.AlertProducer_HostAddress}}/alerts
+Content-Type: application/json
+
+{
+    "sender": "Captain",
+    "message": "Iceberg! we are fucked!",
+    "severity": "Critical"
+}

@@ -1,0 +1,6 @@
+@CrewAlertSystem.NotificationHub_HostAddress = http://localhost:5056
+
+GET {{CrewAlertSystem.NotificationHub_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

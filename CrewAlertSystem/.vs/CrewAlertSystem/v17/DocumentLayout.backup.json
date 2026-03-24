@@ -1,0 +1,271 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A943A25-11FB-4BCF-AFF0-FBE54BE290DD}|CrewAlertSystem.AlertProducer\\CrewAlertSystem.AlertProducer.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.alertproducer\\crewalertsystem.alertproducer.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{8A943A25-11FB-4BCF-AFF0-FBE54BE290DD}|CrewAlertSystem.AlertProducer\\CrewAlertSystem.AlertProducer.csproj|solutionrelative:crewalertsystem.alertproducer\\crewalertsystem.alertproducer.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580104DA-5E4F-47AF-B092-613D4178A9A8}|CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.apphost\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{580104DA-5E4F-47AF-B092-613D4178A9A8}|CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj|solutionrelative:crewalertsystem.apphost\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580104DA-5E4F-47AF-B092-613D4178A9A8}|CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.apphost\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{580104DA-5E4F-47AF-B092-613D4178A9A8}|CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj|solutionrelative:crewalertsystem.apphost\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A943A25-11FB-4BCF-AFF0-FBE54BE290DD}|CrewAlertSystem.AlertProducer\\CrewAlertSystem.AlertProducer.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.alertproducer\\alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A943A25-11FB-4BCF-AFF0-FBE54BE290DD}|CrewAlertSystem.AlertProducer\\CrewAlertSystem.AlertProducer.csproj|solutionrelative:crewalertsystem.alertproducer\\alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580104DA-5E4F-47AF-B092-613D4178A9A8}|CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.apphost\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580104DA-5E4F-47AF-B092-613D4178A9A8}|CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj|solutionrelative:crewalertsystem.apphost\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.notificationhub\\sqspollingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|solutionrelative:crewalertsystem.notificationhub\\sqspollingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A943A25-11FB-4BCF-AFF0-FBE54BE290DD}|CrewAlertSystem.AlertProducer\\CrewAlertSystem.AlertProducer.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.alertproducer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A943A25-11FB-4BCF-AFF0-FBE54BE290DD}|CrewAlertSystem.AlertProducer\\CrewAlertSystem.AlertProducer.csproj|solutionrelative:crewalertsystem.alertproducer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.notificationhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|solutionrelative:crewalertsystem.notificationhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C0D39EA-35ED-4CBF-A88F-0CF63647B2FF}|CrewAlertSystem.ServiceDefaults\\CrewAlertSystem.ServiceDefaults.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.servicedefaults\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C0D39EA-35ED-4CBF-A88F-0CF63647B2FF}|CrewAlertSystem.ServiceDefaults\\CrewAlertSystem.ServiceDefaults.csproj|solutionrelative:crewalertsystem.servicedefaults\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.notificationhub\\crewalertsystem.notificationhub.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|solutionrelative:crewalertsystem.notificationhub\\crewalertsystem.notificationhub.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580104DA-5E4F-47AF-B092-613D4178A9A8}|CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.apphost\\crewalertsystem.apphost.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{580104DA-5E4F-47AF-B092-613D4178A9A8}|CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj|solutionrelative:crewalertsystem.apphost\\crewalertsystem.apphost.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.notificationhub\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|solutionrelative:crewalertsystem.notificationhub\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.notificationhub\\alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|solutionrelative:crewalertsystem.notificationhub\\alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|c:\\pocs\\poc_aspire\\crewalertsystem\\crewalertsystem.notificationhub\\crewalerthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F20D98-B829-4452-A8DF-A2849FEFE474}|CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj|solutionrelative:crewalertsystem.notificationhub\\crewalerthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Alert.cs",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AlertProducer\\Alert.cs",
+              "RelativeDocumentMoniker": "CrewAlertSystem.AlertProducer\\Alert.cs",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AlertProducer\\Alert.cs",
+              "RelativeToolTip": "CrewAlertSystem.AlertProducer\\Alert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:25:22.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AlertProducer\\Program.cs",
+              "RelativeDocumentMoniker": "CrewAlertSystem.AlertProducer\\Program.cs",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AlertProducer\\Program.cs",
+              "RelativeToolTip": "CrewAlertSystem.AlertProducer\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T18:32:40.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AppHost\\Program.cs",
+              "RelativeDocumentMoniker": "CrewAlertSystem.AppHost\\Program.cs",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AppHost\\Program.cs",
+              "RelativeToolTip": "CrewAlertSystem.AppHost\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T15:24:38.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Extensions.cs",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.ServiceDefaults\\Extensions.cs",
+              "RelativeDocumentMoniker": "CrewAlertSystem.ServiceDefaults\\Extensions.cs",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.ServiceDefaults\\Extensions.cs",
+              "RelativeToolTip": "CrewAlertSystem.ServiceDefaults\\Extensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:13:46.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CrewAlertSystem.AlertProducer.http",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AlertProducer\\CrewAlertSystem.AlertProducer.http",
+              "RelativeDocumentMoniker": "CrewAlertSystem.AlertProducer\\CrewAlertSystem.AlertProducer.http",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AlertProducer\\CrewAlertSystem.AlertProducer.http",
+              "RelativeToolTip": "CrewAlertSystem.AlertProducer\\CrewAlertSystem.AlertProducer.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-04T20:38:11.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\Program.cs",
+              "RelativeDocumentMoniker": "CrewAlertSystem.NotificationHub\\Program.cs",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\Program.cs",
+              "RelativeToolTip": "CrewAlertSystem.NotificationHub\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T20:12:53.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SqsPollingService.cs",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\SqsPollingService.cs",
+              "RelativeDocumentMoniker": "CrewAlertSystem.NotificationHub\\SqsPollingService.cs",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\SqsPollingService.cs",
+              "RelativeToolTip": "CrewAlertSystem.NotificationHub\\SqsPollingService.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwEYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T20:06:52.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CrewAlertSystem.NotificationHub.csproj",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj",
+              "RelativeDocumentMoniker": "CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj",
+              "RelativeToolTip": "CrewAlertSystem.NotificationHub\\CrewAlertSystem.NotificationHub.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-05T21:10:05.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AppHost\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CrewAlertSystem.AppHost\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AppHost\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CrewAlertSystem.AppHost\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T21:31:29.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AppHost\\appsettings.json",
+              "RelativeDocumentMoniker": "CrewAlertSystem.AppHost\\appsettings.json",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AppHost\\appsettings.json",
+              "RelativeToolTip": "CrewAlertSystem.AppHost\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T22:02:38.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CrewAlertSystem.AppHost.csproj",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj",
+              "RelativeDocumentMoniker": "CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj",
+              "RelativeToolTip": "CrewAlertSystem.AppHost\\CrewAlertSystem.AppHost.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-04T20:29:02.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Alert.cs",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\Alert.cs",
+              "RelativeDocumentMoniker": "CrewAlertSystem.NotificationHub\\Alert.cs",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\Alert.cs",
+              "RelativeToolTip": "CrewAlertSystem.NotificationHub\\Alert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T20:02:05.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CrewAlertHub.cs",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\CrewAlertHub.cs",
+              "RelativeDocumentMoniker": "CrewAlertSystem.NotificationHub\\CrewAlertHub.cs",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\CrewAlertHub.cs",
+              "RelativeToolTip": "CrewAlertSystem.NotificationHub\\CrewAlertHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T20:03:12.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "CrewAlertSystem.NotificationHub\\wwwroot\\index.html",
+              "ToolTip": "C:\\POCs\\POC_Aspire\\CrewAlertSystem\\CrewAlertSystem.NotificationHub\\wwwroot\\index.html",
+              "RelativeToolTip": "CrewAlertSystem.NotificationHub\\wwwroot\\index.html",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAGMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-05T20:22:18.748Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 182,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

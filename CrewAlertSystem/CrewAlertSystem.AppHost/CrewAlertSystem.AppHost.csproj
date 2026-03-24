@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<Sdk Name="Aspire.AppHost.Sdk" Version="13.1.2" />
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<IsAspireHost>true</IsAspireHost>
+		<OutputType>Exe</OutputType>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Aspire.Hosting.AWS" Version="13.0.0" />
+		<PackageReference Include="LocalStack.Aspire.Hosting" Version="13.1.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\CrewAlertSystem.AlertProducer\CrewAlertSystem.AlertProducer.csproj">
+			<IsAspireProjectResource>true</IsAspireProjectResource>
+		</ProjectReference>
+		<ProjectReference Include="..\CrewAlertSystem.NotificationHub\CrewAlertSystem.NotificationHub.csproj">
+			<IsAspireProjectResource>true</IsAspireProjectResource>
+		</ProjectReference>
+	</ItemGroup>
+
+</Project>

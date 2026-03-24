@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crew Alert Dashboard</title>
+
+    <!-- SignalR client library — connects the browser to our SignalR hub -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #1a1a2e;
+            color: #eee;
+            padding: 2rem;
+        }
+
+        h1 {
+            color: #e94560;
+        }
+
+        #status {
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        #alerts {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .alert-card {
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 5px solid;
+            background: #16213e;
+        }
+
+            .alert-card.Info {
+                border-color: #00b4d8;
+            }
+
+            .alert-card.Warning {
+                border-color: #f4a261;
+            }
+
+            .alert-card.Critical {
+                border-color: #e94560;
+            }
+
+        .alert-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: #aaa;
+        }
+
+        .alert-message {
+            margin-top: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .badge {
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+
+            .badge.Info {
+                background: #00b4d8;
+                color: #000;
+            }
+
+            .badge.Warning {
+                background: #f4a261;
+                color: #000;
+            }
+
+            .badge.Critical {
+                background: #e94560;
+                color: #fff;
+            }
+    </style>
+</head>
+<body>
+    <h1>🚢 Crew Alert Dashboard</h1>
+    <div id="status">Connecting...</div>
+    <div id="alerts"></div>
+
+    <script>
+        // Build a connection to our SignalR hub
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/hubs/crewalerts")
+            // Automatically reconnect if the connection drops
+            .withAutomaticReconnect()
+            .build();
+
+        // Listen for "ReceiveAlert" events broadcast by the server
+        // This matches the SendAsync("ReceiveAlert", ...) call in SqsPollingService
+        connection.on("ReceiveAlert", (alert) => {
+            const container = document.getElementById("alerts");
+            const time = new Date(alert.createdAt).toLocaleTimeString();
+
+            // Build a card for each incoming alert
+            const card = document.createElement("div");
+            card.className = `alert-card ${alert.severity}`;
+            card.innerHTML = `
+                <div class="alert-header">
+                    <span>👤 ${alert.sender}</span>
+                    <span>
+                        <span class="badge ${alert.severity}">${alert.severity}</span>
+                        &nbsp;${time}
+                    </span>
+                </div>
+                <div class="alert-message">${alert.message}</div>
+            `;
+
+            // Add newest alerts at the top
+            container.prepend(card);
+        });
+
+        // Start the connection and update the status indicator
+        connection.start()
+            .then(() => {
+                document.getElementById("status").textContent = "✅ Connected — waiting for alerts...";
+                document.getElementById("status").style.color = "#4caf50";
+            })
+            .catch(err => {
+                document.getElementById("status").textContent = "❌ Connection failed";
+                document.getElementById("status").style.color = "#e94560";
+                console.error(err);
+            });
+
+        // Update status on reconnection events
+        connection.onreconnecting(() => {
+            document.getElementById("status").textContent = "🔄 Reconnecting...";
+        });
+        connection.onreconnected(() => {
+            document.getElementById("status").textContent = "✅ Reconnected";
+        });
+    </script>
+</body>
+</html>
